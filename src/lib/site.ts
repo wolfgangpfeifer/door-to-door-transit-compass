@@ -9,5 +9,5 @@ export const SITE = {
   ownerAddress: ["Gartenstraße 13", "66132 Saarbrücken"],
   email: "wp@wolfgangpfeifer.de",
   phone: "+49 (0) 177 / 270 42 14",
-  sourceUrl: "",
+  sourceUrl: "https://github.com/wolfgangpfeifer/door-to-door-transit-compass",
 };
