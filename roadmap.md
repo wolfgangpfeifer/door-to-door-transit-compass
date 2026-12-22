@@ -5,4 +5,4 @@
 - [ ] Quellcode-Link eintragen — wartet auf das öffentliche Repository des Nutzers
 - [ ] Adresse der Website eintragen (hreflang) — steht erst mit der Veröffentlichung fest
 - [ ] Veröffentlichen — wartet auf Freigabe; Impressum und Datenschutz bis dahin als Entwurf
-- [ ] Lizenzdatei anlegen — wartet auf die Wahl der Lizenz
+- [x] MIT-Lizenzdatei mit Wolfgang Pfeifer als Urheber anlegen
