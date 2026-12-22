@@ -28,3 +28,14 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All Transitous calls and the pure timetable logic (sorting, delay status, house-number ranking, polyline) live in `src/lib/transit.ts` and run only in the browser — the API terms need the visitor's Referer, so never proxy them through a server function.
+- No backend, database, cookies, analytics or third-party CDNs; fonts and libraries are bundled — privacy promise of the site.
+- No service worker: the site is installable by manifest only, and timetable data must never be cached offline.
+- UI text lives in `src/lib/i18n.ts` (de/en/ar, one `Dict` type); components take `t`/`lang` and never hard-code copy — keeps the three languages complete.
+- Pages live under `src/routes/$lang.*`; `<html lang dir>` is set in `__root.tsx` from the `lang` param. Use logical CSS properties and wrap street/stop names in `<bdi>` — Arabic is RTL.
+- Brand colors are the client's hex values as tokens in `src/styles.css` (`light-dark()` follows the device); prototype styles are `hf-*` classes there.
+- `maplibre-gl` is pinned to 4.x and imported dynamically inside `RouteMap` — it is browser-only and v6 changed its worker setup.
+- Operator details (name, address, mail, source link, public URL) come from `src/lib/site.ts` only.
